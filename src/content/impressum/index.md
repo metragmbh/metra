@@ -25,10 +25,10 @@ sections:
       **Web:** [www.metra-baulogistik.de](https://www.metra-baulogistik.de)
   - title: Redaktionell Verantwortlicher
     content: |
-      Sascha Trajkovic  
-      METRA Baulogistik & Projektsteuerung GmbH  
-      Im Mediapark 5  
-      50670 Köln
+      Saša Trajkovic\
+      METRA Baulogistik & Projektsteuerung GmbH\
+      Breite Straße 28-30\
+      50667 Köln
   - title: EU-Streitschlichtung
     content: >
       Die Europäische Kommission stellt eine Plattform zur
